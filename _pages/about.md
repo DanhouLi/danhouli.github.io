@@ -76,7 +76,7 @@ I am on the 2026--2027 academic job market.
 
   /* 4. Resize and perfectly center the profile photo */
   .profile img {
-    max-width: 250px !important; /* Change this number to adjust size */
+    max-width: 230px !important; /* Change this number to adjust size */
     width: 100% !important;
     height: auto !important;
     margin: 0 auto !important;
