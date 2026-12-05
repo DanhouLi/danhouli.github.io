@@ -202,7 +202,7 @@ nav .navbar-nav .nav-link {
   /* Paragraph Gap */
   .about-bio > p {
   margin-top: 0;
-  margin-bottom: 0.8rem;
+  margin-bottom: 0.85rem;
 }
 </style>
 
