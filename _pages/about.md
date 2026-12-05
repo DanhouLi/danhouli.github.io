@@ -20,7 +20,7 @@ latest_posts:
   enabled: false
 ---
 
-<div style="font-weight: 400; font-size: 1.15em; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;" markdown="1">
+<div class="about-bio" style="font-weight: 400; font-size: 1.15em; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;" markdown="1">
 
 Welcome to my homepage! I am Danhou Li, a PhD candidate at the Department of Economics, National University of Singapore (NUS). Before joining NUS, I obtained my Bachelor’s and Master’s degrees in Economics from the Chinese University of Hong Kong (CUHK).
 
@@ -199,6 +199,11 @@ nav .navbar-nav .nav-link {
     font-weight: 300 !important;
   }
 
+  /* Paragraph Gap */
+  .about-bio > p {
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+}
 </style>
 
   <script>
